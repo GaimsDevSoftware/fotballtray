@@ -42,3 +42,8 @@ Hit **Test voice** or **Test commentary** to hear it.
 ## License
 
 [MIT](LICENSE), 2026 GaimsDevSoftware
+
+## Dokumentasjon
+
+- Oversikt over alle appene fra GaimsDevSoftware: https://gaimsdevsoftware.github.io/hub/apps/fotballtray.html
+- Guide: Live fotballresultater i systemtray pa KDE Plasma 6: https://gaimsdevsoftware.github.io/hub/blog/fotball-live-systemtray-plasma6.html
